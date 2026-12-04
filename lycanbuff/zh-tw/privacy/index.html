@@ -17,14 +17,14 @@
   </header>
 
   <h1>隱私權政策</h1>
-  <p class="sub">最後更新：2026-11-04。適用於 Android 與 Windows 版的 LycanBuff App 以及本網站。若本中文版與英文版有出入，以英文版為準。</p>
+  <p class="sub">最後更新：2026-12-04。適用於 Android 與 Windows 版的 LycanBuff App 以及本網站。若本中文版與英文版有出入，以英文版為準。</p>
 
   <h2>摘要</h2>
   <p>LycanBuff 不收集、不出售、不分享任何個人資料。開發者沒有伺服器，不會收到你的資料。App 沒有廣告、分析、追蹤，也沒有當機回報服務，完全可以離線使用。登入是選用的，只用來把備份存到你自己的 Google 雲端硬碟或 Microsoft OneDrive。</p>
 
   <h2>留在你裝置上的資料</h2>
   <ul>
-    <li><strong>訓練資料</strong>：動作、範本、訓練、各組紀錄與設定，存在 App 私有儲存空間中的資料庫。</li>
+    <li><strong>訓練資料</strong>：動作、範本、訓練、各組紀錄、你輸入的身體數據（例如體重、體脂率、圍度）與設定，存在 App 私有儲存空間中的資料庫。這些資料包含在你的備份中，不會分享給任何其他 App 或服務。</li>
     <li><strong>還原之前</strong>：App 會在私有儲存空間保留一份目前資料的副本，讓你可以復原上一次的還原。</li>
     <li><strong>你匯出或匯入的檔案</strong>：備份與 CSV 匯出存到你選擇的位置；匯入的 Strong CSV 只在你的裝置上讀取。</li>
     <li><strong>通知</strong>：休息計時的提醒與「訓練進行中」通知都在裝置上排程，不會傳送到任何通知伺服器。</li>
@@ -39,7 +39,7 @@
     <li><strong>分享</strong>：Google 使用者資料不會分享或轉移給任何人。App 只連線到 Google 自己的服務（<code>accounts.google.com</code>、<code>oauth2.googleapis.com</code>、<code>www.googleapis.com</code>），沒有任何其他對象會收到這些資料。</li>
   </ul>
   <p>LycanBuff 對於從 Google API 取得之資訊的使用與轉移，遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 服務使用者資料政策</a>，包括其中的「有限使用」規定。</p>
-  <p><strong>停止使用</strong>：在 App 設定中選擇「登出」，會刪除裝置上的權杖並撤銷 App 的存取權。你也可以在 <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a> 移除 LycanBuff。要刪除備份，請刪除你 Google 雲端硬碟中的 <em>LycanBuff</em> 資料夾。</p>
+  <p><strong>停止使用</strong>：在 App 設定中選擇「登出」，會從那台裝置移除權杖（你其他的裝置仍維持登入）。要撤銷所有裝置的存取權，請到 <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a> 移除 LycanBuff。要刪除備份，請刪除你 Google 雲端硬碟中的 <em>LycanBuff</em> 資料夾。</p>
   <h2>Microsoft OneDrive 備份（選用）</h2>
   <p>只有在你選擇「備份到 OneDrive」並以 Microsoft 帳號登入後，LycanBuff 才會使用你的 Microsoft 帳號，方式如下。同一時間只會登入一個雲端硬碟。</p>
   <ul>
@@ -53,6 +53,7 @@
   <h2>權限</h2>
   <ul>
     <li><strong>通知與鬧鐘</strong>（Android）：用於休息計時的提醒。</li>
+    <li><strong>前景服務</strong>（Android，health 類型）：訓練進行中讓通知與上面的按鈕保持更新，訓練結束就停止。Android 規定這個類型要宣告「高取樣率感測器」權限；LycanBuff 不會讀取任何感測器或健康資料。</li>
     <li><strong>保持螢幕開啟</strong>：訓練進行中，且你沒有關閉這個設定時。</li>
     <li><strong>網際網路</strong>：只用於上述的 Google 雲端硬碟或 OneDrive 備份。</li>
   </ul>

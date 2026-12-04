@@ -17,14 +17,14 @@
   </header>
 
   <h1>Privacy policy</h1>
-  <p class="sub">Last updated: 2026-11-04. Applies to the app LycanBuff for Android and Windows and to this web site.</p>
+  <p class="sub">Last updated: 2026-12-04. Applies to the app LycanBuff for Android and Windows and to this web site.</p>
 
   <h2>In short</h2>
   <p>LycanBuff does not collect, sell or share any personal data. The developer runs no server and never receives your data. The app has no ads, no analytics, no tracking and no crash reporting service, and it works fully offline. Signing in is optional and is used only to keep backups in your own Google Drive or Microsoft OneDrive.</p>
 
   <h2>What stays on your device</h2>
   <ul>
-    <li><strong>Your training data</strong>: exercises, templates, workouts, sets and settings are stored in a database in the app's private storage on your device.</li>
+    <li><strong>Your training data</strong>: exercises, templates, workouts, sets, the body measurements you enter (such as body weight, body fat and circumferences) and settings are stored in a database in the app's private storage on your device. They are part of your backups and are not shared with any other app or service.</li>
     <li><strong>Before a restore</strong>: the app keeps one copy of your data in its private storage so that you can undo the last restore.</li>
     <li><strong>Files you export or import</strong>: backups and CSV exports are saved where you choose; a Strong CSV you import is read on your device only.</li>
     <li><strong>Notifications</strong>: the rest timer alarm and the "workout in progress" notification are scheduled on your device. Nothing is sent to a notification server.</li>
@@ -39,7 +39,7 @@
     <li><strong>Sharing</strong>: Google user data is not shared with or transferred to anyone. The app connects only to Google's own services (<code>accounts.google.com</code>, <code>oauth2.googleapis.com</code>, <code>www.googleapis.com</code>); no other party receives the data.</li>
   </ul>
   <p>LycanBuff's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
-  <p><strong>To stop</strong>: choose <em>Sign out</em> in the app's settings; this removes the token from your device and revokes the app's access. You can also remove LycanBuff at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>. To delete the backups, delete the <em>LycanBuff</em> folder in your Google Drive.</p>
+  <p><strong>To stop</strong>: choose <em>Sign out</em> in the app's settings to remove the token from that device (your other devices stay signed in). To revoke access for all devices, remove LycanBuff at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>. To delete the backups, delete the <em>LycanBuff</em> folder in your Google Drive.</p>
   <h2>Microsoft OneDrive backup (optional)</h2>
   <p>Only if you choose <em>Back up to OneDrive</em> and sign in with your Microsoft account does LycanBuff use your Microsoft account, as follows. You are signed in to one cloud drive at a time.</p>
   <ul>
@@ -53,6 +53,7 @@
   <h2>Permissions</h2>
   <ul>
     <li><strong>Notifications and alarms</strong> (Android): for the rest timer alarm.</li>
+    <li><strong>Foreground service</strong> (Android, health type): keeps the workout notification and its buttons up to date while a workout is in progress, and stops when it ends. Android lists the high sampling rate sensors permission as a requirement of this service type; LycanBuff does not read any sensor or health data.</li>
     <li><strong>Keep the screen on</strong>: during a workout, if you leave this setting on.</li>
     <li><strong>Internet</strong>: used only for the Google Drive or OneDrive backup described above.</li>
   </ul>
